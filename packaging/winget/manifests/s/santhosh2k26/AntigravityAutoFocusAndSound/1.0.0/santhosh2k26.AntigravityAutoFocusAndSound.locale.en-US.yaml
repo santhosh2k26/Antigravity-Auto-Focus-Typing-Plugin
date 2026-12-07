@@ -1,0 +1,24 @@
+﻿# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: santhosh2k26.AntigravityAutoFocusAndSound
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: santhosh2k26
+PublisherUrl: https://github.com/santhosh2k26
+PackageName: Antigravity Auto Focus & Sound
+PackageUrl: https://github.com/santhosh2k26/Antigravity-Auto-Focus-Typing-Plugin
+License: MIT
+ShortDescription: Automatically focuses the Antigravity chat input on app switch or center-editor click, with a soft typing sound.
+Description: >-
+  Antigravity Auto Focus & Sound is a lightweight Windows desktop utility that
+  automatically focuses the Antigravity IDE chat input when returning via
+  Alt+Tab, clicking the center editor area, or closing editor tabs, and plays
+  a soft keystroke sound when typing in the Antigravity Editor and Terminal.
+Tags:
+- antigravity
+- productivity
+- auto-focus
+- keyboard
+- flutter
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
